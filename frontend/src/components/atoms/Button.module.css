@@ -1,0 +1,190 @@
+/* ========================================
+   PREMIUM MINIMALIST BUTTON COMPONENT
+   Electric Rose Gradient & Tactile Feedback
+   ======================================== */
+
+.button {
+  /* Layout */
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 48px;
+  padding: 0 var(--space-lg);
+
+  /* Typography - Optical Centering */
+  font-family: var(--font-body);
+  font-size: var(--text-body);
+  font-weight: var(--weight-semibold);
+  line-height: 1;
+  text-align: center;
+
+  /* Visual */
+  border: none;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  user-select: none;
+
+  /* Transitions */
+  transition: transform var(--transition-base) var(--ease-out),
+    box-shadow var(--transition-base) var(--ease-out),
+    opacity var(--transition-base) var(--ease-out);
+
+  /* Base Shadow */
+  box-shadow: var(--shadow-sm);
+}
+
+/* ----------------------------------------
+   HOVER STATE - Signature Lift
+   ---------------------------------------- */
+.button:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-lg);
+}
+
+/* ----------------------------------------
+   ACTIVE STATE - Tactile Feedback
+   ---------------------------------------- */
+.button:active:not(:disabled) {
+  transform: scale(0.98);
+  box-shadow: var(--shadow-sm);
+}
+
+/* ----------------------------------------
+   DISABLED STATE
+   ---------------------------------------- */
+.button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+/* ----------------------------------------
+   VARIANTS
+   ---------------------------------------- */
+
+/* Primary - Electric Rose Gradient */
+.primary {
+  background: var(--primary-gradient);
+  color: #FFFFFF;
+  font-weight: var(--weight-semibold);
+}
+
+.primary:hover:not(:disabled) {
+  box-shadow: 0 10px 20px -5px rgba(255, 56, 92, 0.4);
+}
+
+/* Secondary - Subtle Contrast */
+.secondary {
+  background-color: var(--bg-secondary);
+  color: var(--text-primary);
+  border: 1px solid var(--border-subtle);
+}
+
+.secondary:hover:not(:disabled) {
+  background-color: var(--bg-tertiary);
+  border-color: var(--border-default);
+}
+
+/* Outline - Ghost Style */
+.outline {
+  background-color: transparent;
+  color: var(--primary-solid);
+  border: 2px solid var(--primary-solid);
+}
+
+.outline:hover:not(:disabled) {
+  background-color: var(--primary-solid);
+  color: #FFFFFF;
+}
+
+/* Danger - Error State */
+.danger {
+  background-color: var(--error);
+  color: #FFFFFF;
+}
+
+.danger:hover:not(:disabled) {
+  box-shadow: 0 10px 20px -5px rgba(239, 68, 68, 0.4);
+}
+
+/* Success - Confirmation State */
+.success {
+  background-color: var(--success);
+  color: #FFFFFF;
+}
+
+.success:hover:not(:disabled) {
+  box-shadow: 0 10px 20px -5px rgba(16, 185, 129, 0.4);
+}
+
+/* ----------------------------------------
+   SIZES
+   ---------------------------------------- */
+.small {
+  height: 36px;
+  padding: 0 var(--space-md);
+  font-size: var(--text-caption);
+}
+
+.large {
+  height: 56px;
+  padding: 0 var(--space-xl);
+  font-size: var(--text-body-lg);
+}
+
+/* ----------------------------------------
+   FULL WIDTH
+   ---------------------------------------- */
+.fullWidth {
+  width: 100%;
+}
+
+/* ----------------------------------------
+   ICON BUTTON
+   ---------------------------------------- */
+.iconButton {
+  width: 48px;
+  padding: 0;
+  aspect-ratio: 1;
+}
+
+.iconButton.small {
+  width: 36px;
+  height: 36px;
+}
+
+.iconButton.large {
+  width: 56px;
+  height: 56px;
+}
+
+/* ----------------------------------------
+   LOADING STATE
+   ---------------------------------------- */
+.loading {
+  position: relative;
+  color: transparent;
+  pointer-events: none;
+}
+
+.loading::after {
+  content: '';
+  position: absolute;
+  width: 16px;
+  height: 16px;
+  top: 50%;
+  left: 50%;
+  margin-left: -8px;
+  margin-top: -8px;
+  border: 2px solid transparent;
+  border-top-color: currentColor;
+  border-radius: 50%;
+  animation: spin 0.6s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}

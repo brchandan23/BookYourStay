@@ -1,0 +1,22 @@
+.listingsContainer {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 2rem;
+    padding: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.noListings {
+    text-align: center;
+    padding: 4rem;
+    font-size: 1.2rem;
+    color: #555;
+}
+
+@media (max-width: 600px) {
+    .listingsContainer {
+        padding: 1rem;
+        gap: 1rem;
+    }
+}

@@ -1,0 +1,10 @@
+    version: "3.7"
+    services:
+      n8n:
+        image: n8nio/n8n
+        ports:
+          - "5678:5678"
+        environment:
+          - DB_SQLITE_VACUUM_ON_STARTUP=true
+        volumes:
+          - ./n8n:/home/node/.n8n

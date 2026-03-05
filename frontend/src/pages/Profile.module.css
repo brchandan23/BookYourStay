@@ -1,0 +1,90 @@
+.profileContainer {
+    max-width: 900px;
+    margin: 2rem auto;
+    padding: 2rem;
+}
+
+.profileContainer h1 {
+    text-align: center;
+    margin-bottom: 2rem;
+}
+
+.tabContainer {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 2rem;
+    border-bottom: 1px solid #ddd;
+}
+
+.tabButton {
+    padding: 1rem 1.5rem;
+    cursor: pointer;
+    border: none;
+    background-color: transparent;
+    font-size: 1.1rem;
+    color: #555;
+    border-bottom: 3px solid transparent;
+    margin-bottom: -1px; /* To align with the container's border */
+}
+
+.tabButton.active {
+    color: #000;
+    border-bottom-color: #f53d50;
+}
+
+.section {
+    margin-bottom: 3rem;
+}
+
+.managementList {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.listItem {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+    background-color: #fff;
+    border: 1px solid #eee;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.reviewInfo p {
+    margin: 0;
+}
+
+.reviewInfo p:first-child {
+    font-weight: bold;
+    margin-bottom: 0.25rem;
+}
+
+.itemActions {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.editBtn, .deleteBtn {
+    padding: 0.5rem 1rem;
+    border: none;
+    border-radius: 4px;
+    color: white;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+.editBtn {
+    background-color: #007bff;
+}
+
+.deleteBtn {
+    background-color: #dc3545;
+}
+
+.error {
+    color: red;
+    text-align: center;
+}

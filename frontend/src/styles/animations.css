@@ -1,0 +1,291 @@
+/* ========================================
+   ANIMATION & MOTION DESIGN SYSTEM
+   Premium Minimalist Micro-interactions
+   ======================================== */
+
+/* ----------------------------------------
+   KEYFRAME ANIMATIONS
+   ---------------------------------------- */
+
+/* Modal Entrance - Spring Feel */
+@keyframes modalEnter {
+    from {
+        opacity: 0;
+        transform: scale(0.95);
+    }
+
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+/* Fade In */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+
+    to {
+        opacity: 1;
+    }
+}
+
+/* Slide In from Bottom */
+@keyframes slideInUp {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Slide In from Top */
+@keyframes slideInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Shimmer - For Skeleton Loaders */
+@keyframes shimmer {
+    0% {
+        background-position: -1000px 0;
+    }
+
+    100% {
+        background-position: 1000px 0;
+    }
+}
+
+/* Pulse - For Loading States */
+@keyframes pulse {
+
+    0%,
+    100% {
+        opacity: 1;
+    }
+
+    50% {
+        opacity: 0.5;
+    }
+}
+
+/* Spin - For Spinners */
+@keyframes spin {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* Scale Bounce - For Success Feedback */
+@keyframes scaleBounce {
+    0% {
+        transform: scale(0);
+    }
+
+    50% {
+        transform: scale(1.1);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
+
+/* ----------------------------------------
+   UTILITY ANIMATION CLASSES
+   ---------------------------------------- */
+
+.animate-modal-enter {
+    animation: modalEnter var(--transition-slow) var(--ease-spring);
+}
+
+.animate-fade-in {
+    animation: fadeIn var(--transition-base) var(--ease-out);
+}
+
+.animate-slide-in-up {
+    animation: slideInUp var(--transition-base) var(--ease-out);
+}
+
+.animate-slide-in-down {
+    animation: slideInDown var(--transition-base) var(--ease-out);
+}
+
+.animate-shimmer {
+    animation: shimmer 2s infinite linear;
+    background: linear-gradient(90deg,
+            var(--bg-secondary) 0%,
+            var(--bg-tertiary) 50%,
+            var(--bg-secondary) 100%);
+    background-size: 1000px 100%;
+}
+
+.animate-pulse {
+    animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+.animate-spin {
+    animation: spin 1s linear infinite;
+}
+
+.animate-scale-bounce {
+    animation: scaleBounce var(--transition-slow) var(--ease-spring);
+}
+
+/* ----------------------------------------
+   HOVER EFFECTS
+   ---------------------------------------- */
+
+/* Lift Effect - The Signature Hover */
+.hover-lift {
+    transition: transform var(--transition-base) var(--ease-out),
+        box-shadow var(--transition-base) var(--ease-out);
+}
+
+.hover-lift:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-lg);
+}
+
+/* Grow Effect */
+.hover-grow {
+    transition: transform var(--transition-base) var(--ease-out);
+}
+
+.hover-grow:hover {
+    transform: scale(1.02);
+}
+
+/* Glow Effect */
+.hover-glow {
+    transition: box-shadow var(--transition-base) var(--ease-out);
+}
+
+.hover-glow:hover {
+    box-shadow: 0 0 20px rgba(255, 56, 92, 0.3);
+}
+
+/* ----------------------------------------
+   ACTIVE/CLICK EFFECTS
+   ---------------------------------------- */
+
+.active-shrink:active {
+    transform: scale(0.98);
+}
+
+/* ----------------------------------------
+   TRANSITION UTILITIES
+   ---------------------------------------- */
+
+.transition-all {
+    transition: all var(--transition-base) var(--ease-out);
+}
+
+.transition-colors {
+    transition: color var(--transition-base) var(--ease-out),
+        background-color var(--transition-base) var(--ease-out),
+        border-color var(--transition-base) var(--ease-out);
+}
+
+.transition-transform {
+    transition: transform var(--transition-base) var(--ease-out);
+}
+
+.transition-opacity {
+    transition: opacity var(--transition-base) var(--ease-out);
+}
+
+/* ----------------------------------------
+   PAGE TRANSITIONS
+   ---------------------------------------- */
+
+.page-enter {
+    animation: fadeIn var(--transition-slow) var(--ease-out);
+}
+
+.page-exit {
+    animation: fadeIn var(--transition-slow) var(--ease-out) reverse;
+}
+
+/* ----------------------------------------
+   STAGGER ANIMATIONS (for lists)
+   ---------------------------------------- */
+
+@keyframes staggerFadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.stagger-item {
+    animation: staggerFadeIn 0.4s var(--ease-out) both;
+}
+
+.stagger-item:nth-child(1) {
+    animation-delay: 0.05s;
+}
+
+.stagger-item:nth-child(2) {
+    animation-delay: 0.1s;
+}
+
+.stagger-item:nth-child(3) {
+    animation-delay: 0.15s;
+}
+
+.stagger-item:nth-child(4) {
+    animation-delay: 0.2s;
+}
+
+.stagger-item:nth-child(5) {
+    animation-delay: 0.25s;
+}
+
+.stagger-item:nth-child(6) {
+    animation-delay: 0.3s;
+}
+
+.stagger-item:nth-child(7) {
+    animation-delay: 0.35s;
+}
+
+.stagger-item:nth-child(8) {
+    animation-delay: 0.4s;
+}
+
+/* ----------------------------------------
+   REDUCED MOTION SUPPORT
+   ---------------------------------------- */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
